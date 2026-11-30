@@ -3,6 +3,15 @@
   "generatedAt": null,
   "items": [
     {
+      "id": "320049d19f156127a76c3b3d55f54b2244c95a58314903d87a75e8baa629a95e",
+      "productSlug": "holmesgpt",
+      "sourceFeedUrl": "https://github.com/HolmesGPT/holmesgpt/releases.atom",
+      "sourceUrl": "https://github.com/HolmesGPT/holmesgpt/releases/tag/0.49.0",
+      "title": "0.49.0",
+      "summary": "Breaking Change The Holmes HTTP API now requires an API key by default (Helm installs). The chart generates it into the -holmes-api-auth Secret; send it as X-API-Key . Set apiAuth.enabled: false to keep the previous behaviour. See https://holmesgpt.dev/dev/reference/http-api/#authentication for details. What's Changed Add API credentials configuration to the Helm chart by @Avi-Robusta in #2796 Full Changelog : 0.48.0...0.49.0",
+      "publishedAt": "2026-11-30T07:54:53.000Z"
+    },
+    {
       "id": "7d6ee034e3b21fc5e9a7d54f5496157b11f65d6ecfef4b8fc5bc63c8674be646",
       "productSlug": "holmesgpt",
       "sourceFeedUrl": "https://github.com/HolmesGPT/holmesgpt/releases.atom",
@@ -82,15 +91,6 @@
       "title": "0.45.0",
       "summary": "What's Changed ROB-1291 Multi-tenant Prometheus toolset (Mimir X-Scope-OrgID routed by a Kubernetes label) by @RoiGlinik in #2555 ROB-1525 Reuse the server's cached tool executor in /api/info and the OAuth callback by @RoiGlinik in #2592 Keep an executor rebuilt while a toolset refresh runs by @RoiGlinik in #2591 Check toolsets once in the refresh cycle that builds the executor by @RoiGlinik in #2595 ROB-1365 Stop regenerating the remediation MCP auth token on every render by @naomi-robusta in #2537 Support internal request kinds (oauth_callback, holmes_logs) in tool-call worker by @arikalon1 in #2520 Full Changelog : 0.44.0...0.45.0",
       "publishedAt": "2026-10-15T08:20:25.000Z"
-    },
-    {
-      "id": "2a973cffdd69098b2484ad4ea1e70f7713b20b152f762855720f788aa952a98a",
-      "productSlug": "holmesgpt",
-      "sourceFeedUrl": "https://github.com/HolmesGPT/holmesgpt/releases.atom",
-      "sourceUrl": "https://github.com/HolmesGPT/holmesgpt/releases/tag/0.45.0-alpha",
-      "title": "0.45.0-alpha",
-      "summary": "What's Changed ROB-1291 Multi-tenant Prometheus toolset (Mimir X-Scope-OrgID routed by a Kubernetes label) by @RoiGlinik in #2555 ROB-1525 Reuse the server's cached tool executor in /api/info and the OAuth callback by @RoiGlinik in #2592 Keep an executor rebuilt while a toolset refresh runs by @RoiGlinik in #2591 Check toolsets once in the refresh cycle that builds the executor by @RoiGlinik in #2595 ROB-1365 Stop regenerating the remediation MCP auth token on every render by @naomi-robusta in #2537 Support internal request kinds (oauth_callback, holmes_logs) in tool-call worker by @arikalon1 in #2520 Full Changelog : 0.44.0...0.45.0",
-      "publishedAt": "2026-10-15T07:51:03.000Z"
     },
     {
       "id": "a507090cafc6ae5a311a53e843f7b31cd7b751d15afeca125cb223ed53272160",
