@@ -1,0 +1,22 @@
+name: LogBrew
+slug: logbrew
+url: https://logbrew.co
+summary: >-
+  Error tracking, logs, traces, and product analytics in one tool, with a hosted MCP server that lets coding agents
+  investigate production errors.
+deployment:
+  - saas
+opensource: false
+tags:
+  - Observability
+  - Incident Response
+dateAdded: '2026-12-07'
+claimed: false
+screenshot: /screenshots/logbrew.png
+logo: /logos/logbrew.png
+screenshot_last_fetched: '2026-12-07'
+features:
+  - Groups production errors into issues with stack traces, logs, traces, and the release that shipped them
+  - Hosted MCP server lets any AI agent read an issue and its evidence over OAuth
+  - Agent skills that walk an agent from an error to a fix and check the next release
+github: https://github.com/LogBrewCo
