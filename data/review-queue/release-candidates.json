@@ -183,6 +183,15 @@
       "publishedAt": "2026-04-22T07:04:13.000Z"
     },
     {
+      "id": "8bedcb20e37a254fc7b894ebafdbfdb6e651f1a0633f71999f87c18599973500",
+      "productSlug": "kagent",
+      "sourceFeedUrl": "https://github.com/kagent-dev/kagent/releases.atom",
+      "sourceUrl": "https://github.com/kagent-dev/kagent/releases/tag/v1.0.2",
+      "title": "v1.0.2",
+      "summary": "What's Changed Other Changes [backport] fix(ui): bump nginx to 1.31.9 for HTTP/2 CVEs by @Charlesthebird in #3732 [backport] fix(python): serve OpenAI, CrewAI, and LangGraph BYO agents over gRPC by @supreme-gg-gg in #3795 [backport] [3509] - Treat the UI as an optional client of the 1.x platform by @fiunchinho in #3845 [backport] fix(python): keep request headers out of stored session state by @shashankram in #3989 Full Changelog : v1.0.1...v1.0.2",
+      "publishedAt": "2026-12-11T22:06:28.000Z"
+    },
+    {
       "id": "adbfc46f36d6362c268a4c6b38e145fa695bd7cc2c1543894b98a81e75ccc31c",
       "productSlug": "kagent",
       "sourceFeedUrl": "https://github.com/kagent-dev/kagent/releases.atom",
@@ -253,15 +262,6 @@
       "title": "v0.10.6",
       "summary": "What's Changed Bug Fixes fix: move Python ADK images to Wolfi and disable Substrate on release/v0.10.x by @iplay88keys in #3539 Full Changelog : v0.10.5...v0.10.6",
       "publishedAt": "2026-11-05T22:41:38.000Z"
-    },
-    {
-      "id": "674414a455a6d998f9ae61434a841501b84f77af4b7c675f79779ce28cfba455",
-      "productSlug": "kagent",
-      "sourceFeedUrl": "https://github.com/kagent-dev/kagent/releases.atom",
-      "sourceUrl": "https://github.com/kagent-dev/kagent/releases/tag/v0.10.5",
-      "title": "v0.10.5",
-      "summary": "What's Changed Bug Fixes fix(deps): resolve CVEs in v0.10.x runtime images by @iplay88keys in #3522 Full Changelog : v0.10.4...v0.10.5",
-      "publishedAt": "2026-11-04T19:49:55.000Z"
     },
     {
       "id": "09430fe2bb8689c50afd774273b6840d88fa20291350fcd9616f28f7bed26d8a",
