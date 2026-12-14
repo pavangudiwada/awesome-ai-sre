@@ -1,0 +1,20 @@
+name: oncall-skills
+slug: oncall-skills
+url: https://github.com/aniketatgithub/oncall-skills
+summary: >-
+  Production-engineering judgment skills for AI coding agents: change-safety checks on manifest and config diffs,
+  alert triage, rollback calls, error budgets, and blameless postmortems. Each skill pairs guidance with a
+  deterministic executable check, and the repo publishes its eval scenarios and results.
+deployment:
+  - on-prem
+opensource: true
+tags:
+  - Incident Response
+  - Deployment
+dateAdded: '2026-12-14'
+claimed: true
+features:
+  - Change-safety audit with deterministic risk rules and rollback-plan verification before a prod change lands
+  - Alert triage, deploy correlation, and rollback-call skills with executable checks
+  - ONCALL.md spec for repo-local on-call context, plus published evals
+github: https://github.com/aniketatgithub/oncall-skills
