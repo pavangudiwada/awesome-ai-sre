@@ -183,6 +183,15 @@
       "publishedAt": "2026-04-22T07:04:13.000Z"
     },
     {
+      "id": "d503b114f5dda60525f05fb389237677f360bd97e73f08799c07fbf69c555770",
+      "productSlug": "kagent",
+      "sourceFeedUrl": "https://github.com/kagent-dev/kagent/releases.atom",
+      "sourceUrl": "https://github.com/kagent-dev/kagent/releases/tag/v1.1.0-beta2",
+      "title": "v1.1.0-beta2",
+      "summary": "What's Changed Features feat(api): set runtime CPU and memory limits per Harness by @pood1e in #3625 Other Changes chore(helm): check every workload's nodeSelector and remove unused values by @iplay88keys in #3987 fix(python): keep request headers out of stored session state by @shashankram in #3988 fix(ui): bump dompurify, build tooling and nginx base for CVEs by @Charlesthebird in #3962 Full Changelog : v1.1.0-beta1...v1.1.0-beta2",
+      "publishedAt": "2026-12-14T16:14:53.000Z"
+    },
+    {
       "id": "8bedcb20e37a254fc7b894ebafdbfdb6e651f1a0633f71999f87c18599973500",
       "productSlug": "kagent",
       "sourceFeedUrl": "https://github.com/kagent-dev/kagent/releases.atom",
@@ -262,15 +271,6 @@
       "title": "v0.10.6",
       "summary": "What's Changed Bug Fixes fix: move Python ADK images to Wolfi and disable Substrate on release/v0.10.x by @iplay88keys in #3539 Full Changelog : v0.10.5...v0.10.6",
       "publishedAt": "2026-11-05T22:41:38.000Z"
-    },
-    {
-      "id": "09430fe2bb8689c50afd774273b6840d88fa20291350fcd9616f28f7bed26d8a",
-      "productSlug": "kagent",
-      "sourceFeedUrl": "https://github.com/kagent-dev/kagent/releases.atom",
-      "sourceUrl": "https://github.com/kagent-dev/kagent/releases/tag/v1.0.0-rc2",
-      "title": "v1.0.0-rc2",
-      "summary": "What's Changed Features feat(mcp): discover and invoke agents by @EItanya in #3486 feat(mcp): let embedders extend the /mcp server by @alan-bentley-pgh in #3495 Bug Fixes fix(adk): allow the Bedrock runtime origin in Harness egress by @xianshujun in #3438 fix(helm): narrow and separate controller RBAC permissions by @EItanya in #3378 fix(ui): remediate CVEs in ui by @Charlesthebird in #3489 fix(adk): retry TaskStore calls through a controller restart by @adalundhe in #3391 fix(adk): tell the model why a person rejected a tool call by @fiunchinho in #2947 Documentation docs(test): add Given/When/AssertThat testing skill by @jjamroga in #3448 Testing test(e2e): deflake egress policy probes by @EItanya in #3488 test(secretmaterial): cover ownership checks and Secret write paths by @vedantlavale in #3451 Other Changes adk/models: support Gemini endpoint overrides and Actor JWT auth by @shashankram in #3458 chore(deps): update google-adk[a2a] requirement from =2.12.0 to >=2.13.0, @dependabot [bot] in #3478 chore(deps): bump opentelemetry-instrumentation-grpc from 0.66b1 to 0.66b2 in /python by @dependabot [bot] in #3482 chore(deps): bump google-genai from 2.33.0 to 2.34.0 in /python in the python-google-ai group across 1 directory by @dependabot [bot] in #3485 chore(deps): bump opentelemetry-api from 1.45.1 to 1.45.2 in /python in the python-opentelemetry group across 1 directory by @dependabot [bot] in #3473 chore(deps): update anthropic[vertex] requirement from >=2.2.0 to >=2.3.0 in /python by @dependabot [bot] in #3481 api/models: update ModelProviderConfig discovery contract by @shashankram in #3494 ci: scope GITHUB_TOKEN to read-only in image-scan and migration-immutability by @ayushgharat234 in #3492 Update metadata docs by @Stevenjin8 in #3447 ci: run image scans daily instead of on every push by @timflannagan in #3496 chore(deps): bump the npm-minor-patch group in /ui with 8 updates by @dependabot [bot] in #3472 chore(deps): update langsmith[otel] requirement fro",
-      "publishedAt": "2026-11-04T17:35:07.000Z"
     }
   ]
 }
