@@ -27,11 +27,7 @@ Items with :green_heart: indicate open source projects.
 
 ### Recent Additions (Last 14 Days)
 
-- 2026-10-24 - :green_heart:[OpenSRE.in](https://opensre.in/) (Incident Response)
-- 2026-10-15 - [Anyshift](https://www.anyshift.io/) (Incident Response)
-- 2026-10-15 - [emisar](https://emisar.dev/) (Security)
-- 2026-10-14 - [Autoheal](https://autoheal.ai/use-cases/incident-response) (Incident Response)
-- 2026-10-14 - [AWS DevOps Agent](https://aws.amazon.com/devops-agent/) (Incident Response)
+- 2026-12-07 - [LogBrew](https://logbrew.co) (Observability)
 
 Jump to: [Incident Response](#incident-response) | [Observability](#observability) | [AIOps](#aiops) | [IDP](#idp) | [IaC](#iac) | [Security](#security) | [Deployment](#deployment)
 
@@ -85,7 +81,7 @@ Jump to: [Incident Response](#incident-response) | [Observability](#observabilit
 <p align="left"><a href="#tools">Back to top ↑</a></p>
 
 <a id="observability"></a>
-### Observability (17)
+### Observability (18)
 
 | Name | Summary | Deployment | Links |
 | --- | --- | --- | --- |
@@ -99,6 +95,7 @@ Jump to: [Incident Response](#incident-response) | [Observability](#observabilit
 | [Edge Delta](https://www.edgedelta.com/) | Telemetry-native AI SRE whose AI Teammates detect, investigate, and remediate production issues with approval, reasoning over live logs, metrics, traces, and events. | SaaS | [<img alt="Website" src="assets/icons/website.svg" width="16" />](https://www.edgedelta.com/) [<img alt="LinkedIn" src="assets/icons/linkedin.svg" width="16" />](https://www.linkedin.com/company/edgedelta/) |
 | [Elastic](https://www.elastic.co/observability) | Elastic Observability brings logs, metrics, traces, and application performance data together for monitoring, investigation, and AI-assisted remediation. | SaaS | [<img alt="Website" src="assets/icons/website.svg" width="16" />](https://www.elastic.co/observability) [<img alt="GitHub" src="assets/icons/github.svg" width="16" />](https://github.com/elastic) [<img alt="LinkedIn" src="assets/icons/linkedin.svg" width="16" />](https://www.linkedin.com/company/elastic-co) [<img alt="X" src="assets/icons/x.svg" width="16" />](https://x.com/elastic) |
 | [Lightrun](https://lightrun.com) | Lightrun describes an AI SRE workflow for handling alerts and using live runtime context during development. | SaaS | [<img alt="Website" src="assets/icons/website.svg" width="16" />](https://lightrun.com) [<img alt="LinkedIn" src="assets/icons/linkedin.svg" width="16" />](https://www.linkedin.com/company/lightruntech) |
+| [LogBrew](https://logbrew.co) | Error tracking, logs, traces, and product analytics in one tool, with a hosted MCP server that lets coding agents investigate production errors. | SaaS | [<img alt="Website" src="assets/icons/website.svg" width="16" />](https://logbrew.co) [<img alt="GitHub" src="assets/icons/github.svg" width="16" />](https://github.com/LogBrewCo) |
 | [Logz.io](https://logz.io) | Stop Chasing Alerts. Get Ahead of Problems with AI-Powered Observability. | SaaS | [<img alt="Website" src="assets/icons/website.svg" width="16" />](https://logz.io) [<img alt="LinkedIn" src="assets/icons/linkedin.svg" width="16" />](https://www.linkedin.com/company/logz-io) |
 | [Metoro](https://metoro.io) | Metoro is an AI SRE and Kubernetes observability platform that collects telemetry with eBPF and uses AI agents to detect production issues, investigate alerts, verify deployments, identify root causes, and generate fix PRs. | Multi | [<img alt="Website" src="assets/icons/website.svg" width="16" />](https://metoro.io) [<img alt="GitHub" src="assets/icons/github.svg" width="16" />](https://github.com/metoro-io) [<img alt="LinkedIn" src="assets/icons/linkedin.svg" width="16" />](https://www.linkedin.com/company/metoroai) [<img alt="X" src="assets/icons/x.svg" width="16" />](https://x.com/metoro_ai) [<img alt="Product Hunt" src="assets/icons/producthunt.svg" width="16" />](https://www.producthunt.com/products/metoro) |
 | [Mezmo](https://www.mezmo.com) | Combine intelligent telemetry with AI-driven observability to detect issues, pinpoint root cause, and power agentic operations across logs, metrics, and traces. | SaaS | [<img alt="Website" src="assets/icons/website.svg" width="16" />](https://www.mezmo.com) [<img alt="LinkedIn" src="assets/icons/linkedin.svg" width="16" />](https://www.linkedin.com/company/mezmo) |
