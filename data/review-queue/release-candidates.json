@@ -183,6 +183,15 @@
       "publishedAt": "2026-04-22T07:04:13.000Z"
     },
     {
+      "id": "bd9f7cb23fb67baccd479f81881abefe3351f1f843461933399c2b053da0b691",
+      "productSlug": "kagent",
+      "sourceFeedUrl": "https://github.com/kagent-dev/kagent/releases.atom",
+      "sourceUrl": "https://github.com/kagent-dev/kagent/releases/tag/v1.1.0-rc1",
+      "title": "v1.1.0-rc1",
+      "summary": "What's Changed Features feat(api): Extend EgressPolicy to include an array of []authentications by @spirilis in #3762 Dependencies chore(deps): update anthropic[vertex] requirement from >=2.17.0 to >=2.20.0 in /python by @dependabot [bot] in #4015 chore(deps): update google-adk[a2a] requirement from =2.15.1 to >=2.16.1, @dependabot [bot] in #4014 chore(deps): bump cryptography from 50.0.2 to 51.0.1 in /python by @dependabot [bot] in #4016 chore(deps): bump the python-minor-patch group in /python with 5 updates by @dependabot [bot] in #4011 chore(deps): bump google-genai from 3.7.0 to 3.9.0 in /python in the python-google-ai group across 1 directory by @dependabot [bot] in #4022 chore(deps): update google-adk[a2a,db] requirement from =2.16.0 to >=2.16.1, @dependabot [bot] in #4013 chore(deps): bump the npm-minor-patch group across 1 directory with 10 updates by @dependabot [bot] in #4007 chore(deps): bump actions/setup-go from 7.0.0 to 7.1.0 in the actions group by @dependabot [bot] in #4004 chore(deps): bump buf.build/gen/go/bufbuild/protovalidate/protocolbuffers/go from 1.36.12-20260825204119-511051f7f437.2 to 1.36.12-20261204210525-474a40234d2e.2 in /go by @dependabot [bot] in #4009 chore(deps): update langsmith[otel] requirement from >=0.16.7 to >=0.16.12 in /python by @dependabot [bot] in #4012 Other Changes fix(a2a): prevent hangs on repeated idempotent A2A SendMessage requests by @jcopi in #3953 fix(helm): disable UI service account token automounting by @danvau7 in #3985 chore(ci): remove failing enhancement proposal labeler workflow by @timflannagan in #3954 fix(deps): bump x/net to v0.64.0 and the ant CLI to 2.18.0 by @foxj77 in #4000 feat(ui): show a conversation's record only in the Conversation details dialog by @toreysoloio in #3969 fix(deps): bump istio to clear controller CVEs by @foxj77 in #4001 fix(a2a): Reject task-opening A2A sends that reuse a messageId with different content by @jcopi in #4020 perf(taskstore): save streamed artifact chunks as ev",
+      "publishedAt": "2026-12-17T16:33:35.000Z"
+    },
+    {
       "id": "d503b114f5dda60525f05fb389237677f360bd97e73f08799c07fbf69c555770",
       "productSlug": "kagent",
       "sourceFeedUrl": "https://github.com/kagent-dev/kagent/releases.atom",
@@ -262,15 +271,6 @@
       "title": "v1.0.0-rc3",
       "summary": "What's Changed Features feat(models): suggest current Foundry Grok model IDs by @jayunit100 in #3513 feat(models): suggest Bedrock Grok inference profiles by @jayunit100 in #3523 feat(mcp): session lifecycle and read-back tools in the core MCP server by @QuentinBisson in #3339 feat(ui): manage EgressPolicies from the UI by @alan-bentley-pgh in #3542 feat(telemetry): record the trusted user as user.id by @krisztianfekete in #3552 feat(runtime): bootstrap revision configuration from durable bundles by @supreme-gg-gg in #3515 Bug Fixes fix(cli): confirm before deleting self-managed WorkerPools on uninstall by @iplay88keys in #3511 fix(mcp): drop invoke_agent's top-level oneOf so Gemini accepts it by @jotacamou in #3534 fix(taskstore): finalize failed tasks after execution cancellation by @EItanya in #3541 Other Changes session/lifecycle: support force deletion without suspension by @shashankram in #3530 chore(deps): upgrade Substrate to rc4 and install Atelet separately by @EItanya in #3548 chore(deps): upgrade Substrate to v1.0.0 by @EItanya in #3555 Upgrading from v1.0.0-rc2 This release moves Substrate from v1.0.0-rc2 to v1.0.0. kagent install now installs atelet as its own substrate-atelet release, so atelet can be upgraded before ate-api-server, as Substrate's version skew policy requires. To upgrade an install from v1.0.0-rc2, upgrade Substrate first, moving atelet to substrate-atelet , then upgrade kagent. The steps need Helm 3.17 or later. The commands use the release names and namespaces that kagent install creates. substrate-values.yaml helm get values substrate-podcert -n podcertificate-controller-system -o yaml > podcert-values.yaml\"> SUBSTRATE=oci://ghcr.io/kagent-dev/substrate/helm KAGENT=oci://ghcr.io/kagent-dev/kagent/helm helm get values substrate -n ate-system -o yaml > substrate-values.yaml helm get values substrate-podcert -n podcertificate-controller-system -o yaml > podcert-values.yaml Add GoldenEgressPolicy to the preview list in substrate-values",
       "publishedAt": "2026-11-06T16:53:19.000Z"
-    },
-    {
-      "id": "a15ce265280c662797be8a6f9522bbb61d8bf991bfd4801346d34a11441e8332",
-      "productSlug": "kagent",
-      "sourceFeedUrl": "https://github.com/kagent-dev/kagent/releases.atom",
-      "sourceUrl": "https://github.com/kagent-dev/kagent/releases/tag/v0.10.6",
-      "title": "v0.10.6",
-      "summary": "What's Changed Bug Fixes fix: move Python ADK images to Wolfi and disable Substrate on release/v0.10.x by @iplay88keys in #3539 Full Changelog : v0.10.5...v0.10.6",
-      "publishedAt": "2026-11-05T22:41:38.000Z"
     }
   ]
 }
