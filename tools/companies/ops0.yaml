@@ -3,8 +3,12 @@ slug: ops0
 website: https://ops0.com/
 productSlugs:
   - ops0
+  - oxid
 mappingStatus: confirmed
 sources:
   - label: Official product website
     url: https://ops0.com/
     checkedAt: '2026-09-30'
+  - label: oxid source repository
+    url: https://github.com/ops0-ai/oxid
+    checkedAt: '2026-12-21'
