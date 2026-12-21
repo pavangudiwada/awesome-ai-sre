@@ -27,11 +27,7 @@ Items with :green_heart: indicate open source projects.
 
 ### Recent Additions (Last 14 Days)
 
-- 2026-10-24 - :green_heart:[OpenSRE.in](https://opensre.in/) (Incident Response)
-- 2026-10-15 - [Anyshift](https://www.anyshift.io/) (Incident Response)
-- 2026-10-15 - [emisar](https://emisar.dev/) (Security)
-- 2026-10-14 - [Autoheal](https://autoheal.ai/use-cases/incident-response) (Incident Response)
-- 2026-10-14 - [AWS DevOps Agent](https://aws.amazon.com/devops-agent/) (Incident Response)
+- 2026-12-21 - :green_heart:[oxid](https://oxid.sh) (IaC)
 
 Jump to: [Incident Response](#incident-response) | [Observability](#observability) | [AIOps](#aiops) | [IDP](#idp) | [IaC](#iac) | [Security](#security) | [Deployment](#deployment)
 
@@ -150,11 +146,12 @@ Jump to: [Incident Response](#incident-response) | [Observability](#observabilit
 <p align="left"><a href="#tools">Back to top ↑</a></p>
 
 <a id="iac"></a>
-### IaC (1)
+### IaC (2)
 
 | Name | Summary | Deployment | Links |
 | --- | --- | --- | --- |
 | [Ops0](https://www.ops0.com) | ops0 is preventive cloud security for infrastructure. It finds risks in live cloud environments and routes governed, cost-aware fixes through policy, approval, pull request, and audit workflows. | SaaS | [<img alt="Website" src="assets/icons/website.svg" width="16" />](https://www.ops0.com) [<img alt="LinkedIn" src="assets/icons/linkedin.svg" width="16" />](https://www.linkedin.com/company/ops0) [<img alt="X" src="assets/icons/x.svg" width="16" />](https://x.com/Ops0HQ) |
+| :green_heart:[oxid](https://oxid.sh) | oxid is an open-source infrastructure-as-code engine that runs existing Terraform and OpenTofu configurations, so AI agents, people and CI jobs can apply concurrently with per-resource locks and a run history of who applied what and why. | On-Prem | [<img alt="Website" src="assets/icons/website.svg" width="16" />](https://oxid.sh) [<img alt="GitHub" src="assets/icons/github.svg" width="16" />](https://github.com/ops0-ai/oxid) |
 
 <p align="left"><a href="#tools">Back to top ↑</a></p>
 

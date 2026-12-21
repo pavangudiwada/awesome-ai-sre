@@ -1,0 +1,23 @@
+name: oxid
+slug: oxid
+url: https://oxid.sh
+summary: >-
+  oxid is an open-source infrastructure-as-code engine that runs existing Terraform and OpenTofu configurations, so AI
+  agents, people and CI jobs can apply concurrently with per-resource locks and a run history of who applied what and
+  why.
+deployment:
+  - on-prem
+opensource: true
+tags:
+  - IaC
+  - Deployment
+dateAdded: '2026-12-21'
+claimed: false
+screenshot: /screenshots/oxid.png
+logo: /logos/oxid.png
+screenshot_last_fetched: '2026-12-21'
+features:
+  - Versioned state row and lock per resource in SQLite or PostgreSQL, with stale plans refused
+  - Records who or what started each run (person, CI job, or AI agent such as Claude Code or Codex) and why
+  - Read-only SQL over state and run history, plus OpenTelemetry traces and audit events over OTLP
+github: https://github.com/ops0-ai/oxid
