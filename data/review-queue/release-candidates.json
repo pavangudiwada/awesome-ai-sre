@@ -183,6 +183,15 @@
       "publishedAt": "2026-04-22T07:04:13.000Z"
     },
     {
+      "id": "1ebacf37aeafe1a6f9b1ca158bc4e936bfc133ba144a9d833b1b7f431fed425e",
+      "productSlug": "kagent",
+      "sourceFeedUrl": "https://github.com/kagent-dev/kagent/releases.atom",
+      "sourceUrl": "https://github.com/kagent-dev/kagent/releases/tag/v1.1.1",
+      "title": "v1.1.1",
+      "summary": "What's Changed Other Changes [backport] fix(adk): reject malformed tool call arguments from OpenAI chat completions by @EItanya in #4075 [backport] test(upgrade): run one upgrade and rollback scenario on the user path by @iplay88keys in #4108 [backport] feat(egress): exchange the Actor JWT for a token at an RFC 8693 endpoint by @EItanya in #4109 Full Changelog : v1.1.0...v1.1.1",
+      "publishedAt": "2026-12-23T14:28:36.000Z"
+    },
+    {
       "id": "94ad1fc553d99ad159baf16fd9386802d2bfe963539309dc5172e30609c67f55",
       "productSlug": "kagent",
       "sourceFeedUrl": "https://github.com/kagent-dev/kagent/releases.atom",
@@ -262,15 +271,6 @@
       "title": "v1.0.1",
       "summary": "What's Changed Other Changes [backport] adk/telemetry: honor runtime content capture settings by @shashankram in #3611 [backport] adk/sts: preserve session identity on outbound MCP requests by @shashankram in #3612 [backport] feat: improve install and first-agent onboarding by @EItanya in #3629 Full Changelog : v1.0.0...v1.0.1",
       "publishedAt": "2026-11-12T01:05:00.000Z"
-    },
-    {
-      "id": "677286ee682aa5aa70c8255a378ac0e567ba0feeaccf9f22ace9cba857e26b4a",
-      "productSlug": "kagent",
-      "sourceFeedUrl": "https://github.com/kagent-dev/kagent/releases.atom",
-      "sourceUrl": "https://github.com/kagent-dev/kagent/releases/tag/v1.0.0",
-      "title": "v1.0.0",
-      "summary": "What's Changed Features feat(streaming): configurable nginx, controller, and UI inactivity ti… by @yanivmn in #1973 feat(helm): add controller service annotations by @anthonyhaussman in #2088 feat: enable sharing of chat sessions by @onematchfox in #1935 feat: substrate support for BYO and python runtimes for SandboxAgent CR by @jmhbh in #2043 feat(substrate): bump agent substrate to 0.0.7 by @supreme-gg-gg in #2109 feat(substrate): bump agent substrate to 0.0.8 by @jjamroga in #2140 feat(helm/kagent): support deployment annotations by @anthonyhaussman in #2143 feat: add nodeSelector support to agent helm charts by @the-mentor in #2145 feat: expose icon, provider, documentation URL and version on agent A2A card by @QuentinBisson in #2188 feat: add claude ACP sandbox target by @the-mentor in #2189 feat(sandbox-agents): Store session state in durableDir volume for declarative sandbox agents by @jmhbh in #2171 feat(helm): add UI HTTPRoute by @younsl in #2165 feat(helm): bump bundled oauth2-proxy subchart to ~10.7.0 by @elihai-risk in #2254 feat: default nodeSelector for agent deployments (--default-agent-node-selector) by @elihai-risk in #2259 feat(helm): add podLabels for controller and UI pod templates by @elihai-risk in #2237 feat(helm): add extraObjects for arbitrary manifests by @younsl in #2174 feat(ui-test): Playwright ui tests foundation stage 0 by @cjlg-soloio in #2262 feat: allow read-only shares to read A2A tasks by @QuentinBisson in #2191 feat(controller): make Go (ADK) runtime agent image independently configurable by @QuentinBisson in #2021 feat(helm): allow custom annotations on the default ModelConfig by @marians in #2201 feat(ui-test): Playwright UI E2E suite — helpers + feature flows (stage 2) by @cjlg-soloio in #2264 feat: serve A2A ListTasks from the task store by @QuentinBisson in #2187 feat(models): add maxCompletionTokens for OpenAI by @anthonytwh in #2175 feat(models): wire maxOutputTokens for native Gemini and Vertex by @anthonytwh in #2147 fea",
-      "publishedAt": "2026-11-09T18:43:27.000Z"
     }
   ]
 }
