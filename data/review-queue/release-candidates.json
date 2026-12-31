@@ -183,6 +183,15 @@
       "publishedAt": "2026-04-22T07:04:13.000Z"
     },
     {
+      "id": "bd5c97c6ad574af6cd4a8a8b8a733163a0fa8b88dfc25a8910d49cd498478792",
+      "productSlug": "kagent",
+      "sourceFeedUrl": "https://github.com/kagent-dev/kagent/releases.atom",
+      "sourceUrl": "https://github.com/kagent-dev/kagent/releases/tag/v0.10.8",
+      "title": "v0.10.8",
+      "summary": "What's Changed Bug Fixes fix(deps): fix v0.10.7 image CVEs on release/v0.10.x by @foxj77 in #3864 Other Changes fix(python): keep request headers out of stored session state on release/v0.10.x by @shashankram in #3990 fix(deps): resolve image CVEs on release/v0.10.x by @danielle-mustillo in #4167 Full Changelog : v0.10.7...v0.10.8",
+      "publishedAt": "2026-12-30T21:18:17.000Z"
+    },
+    {
       "id": "1ebacf37aeafe1a6f9b1ca158bc4e936bfc133ba144a9d833b1b7f431fed425e",
       "productSlug": "kagent",
       "sourceFeedUrl": "https://github.com/kagent-dev/kagent/releases.atom",
@@ -262,15 +271,6 @@
       "title": "v0.10.7",
       "summary": "What's Changed Bug Fixes fix: retry the ModelConfig update when the controller writes its status first by @Charlesthebird in #3546 fix(deps): fix v0.10.6 image CVEs and the rolling upgrade test flake on release/v0.10.x by @danielle-mustillo in #3738 fix(ui): use the install namespace on the prompts page by @rogan297 in #3407 fix(deps): bump mcp to 1.30.0 and kagent-tools to 0.3.2 on release/v0.10.x by @danielle-mustillo in #3779 Other Changes ci(release): release v0.10.x by dispatch and never mark it latest by @EItanya in #3567 New Contributors @rogan297 made their first contribution in #3407 Full Changelog : v0.10.6...v0.10.7",
       "publishedAt": "2026-11-23T22:33:36.000Z"
-    },
-    {
-      "id": "136f5fc654da9abd5faaaf3fea87d65ea5362e0b02215c510b853d86b14f3947",
-      "productSlug": "kagent",
-      "sourceFeedUrl": "https://github.com/kagent-dev/kagent/releases.atom",
-      "sourceUrl": "https://github.com/kagent-dev/kagent/releases/tag/v1.0.1",
-      "title": "v1.0.1",
-      "summary": "What's Changed Other Changes [backport] adk/telemetry: honor runtime content capture settings by @shashankram in #3611 [backport] adk/sts: preserve session identity on outbound MCP requests by @shashankram in #3612 [backport] feat: improve install and first-agent onboarding by @EItanya in #3629 Full Changelog : v1.0.0...v1.0.1",
-      "publishedAt": "2026-11-12T01:05:00.000Z"
     }
   ]
 }
