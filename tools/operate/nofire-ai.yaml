@@ -1,7 +1,7 @@
 name: NOFire AI
 slug: nofire-ai
 url: https://www.nofire.ai
-summary: NOFire handles alerts, flags risky changes, turns incidents and tribal knowledge into lasting reliability memory.
+summary: Agents for on-call, incidents, tickets, problems and changes, plus an agent studio to build your own agentic operations, on a safe agentic execution runtime.
 deployment:
   - saas
 opensource: false
