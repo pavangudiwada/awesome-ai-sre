@@ -1,0 +1,16 @@
+name: TFTSR
+slug: tftsr
+website: https://tftsr.com/
+productSlugs:
+  - trcaa
+mappingStatus: confirmed
+sources:
+  - label: Official product overview
+    url: https://trcaa.tftsr.com/
+    checkedAt: '2026-12-31'
+  - label: Official plans and free tier features
+    url: https://trcaa.tftsr.com/pricing
+    checkedAt: '2026-12-31'
+  - label: Public source repository and MIT license
+    url: https://github.com/tftsr-llc/tftsr-devops_investigation
+    checkedAt: '2026-12-31'

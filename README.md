@@ -27,16 +27,12 @@ Items with :green_heart: indicate open source projects.
 
 ### Recent Additions (Last 14 Days)
 
-- 2026-10-24 - :green_heart:[OpenSRE.in](https://opensre.in/) (Incident Response)
-- 2026-10-15 - [Anyshift](https://www.anyshift.io/) (Incident Response)
-- 2026-10-15 - [emisar](https://emisar.dev/) (Security)
-- 2026-10-14 - [Autoheal](https://autoheal.ai/use-cases/incident-response) (Incident Response)
-- 2026-10-14 - [AWS DevOps Agent](https://aws.amazon.com/devops-agent/) (Incident Response)
+- 2026-12-31 - :green_heart:[TRCAA](https://trcaa.tftsr.com/) (Incident Response)
 
 Jump to: [Incident Response](#incident-response) | [Observability](#observability) | [AIOps](#aiops) | [IDP](#idp) | [IaC](#iac) | [Security](#security) | [Deployment](#deployment)
 
 <a id="incident-response"></a>
-### Incident Response (41)
+### Incident Response (42)
 
 | Name | Summary | Deployment | Links |
 | --- | --- | --- | --- |
@@ -78,6 +74,7 @@ Jump to: [Incident Response](#incident-response) | [Observability](#observabilit
 | [TierZero AI](https://www.tierzero.ai) | TierZero's AI agents investigate incidents, triage alerts, and fix production problems automatically — so your engineers can ship faster. | SaaS | [<img alt="Website" src="assets/icons/website.svg" width="16" />](https://www.tierzero.ai) [<img alt="LinkedIn" src="assets/icons/linkedin.svg" width="16" />](https://linkedin.com/company/tierzeroai) |
 | :green_heart:[Tracer](https://www.tracer.cloud) | OS-level AI SRE platform for high-compute workloads that accelerates alert investigation, root-cause analysis, and mitigation inside your environment. | On-Prem | [<img alt="Website" src="assets/icons/website.svg" width="16" />](https://www.tracer.cloud) [<img alt="GitHub" src="assets/icons/github.svg" width="16" />](https://github.com/Tracer-Cloud/open-sre-agent) |
 | [Traversal](https://www.traversal.com/) | Traversal is an enterprise AI SRE platform for automated alert triage, incident investigation, root-cause analysis, and remediation. Its agents combine causal machine learning with production telemetry and support read-only access and flexible on-premise deployments. | On-Prem | [<img alt="Website" src="assets/icons/website.svg" width="16" />](https://www.traversal.com/) [<img alt="LinkedIn" src="assets/icons/linkedin.svg" width="16" />](https://www.linkedin.com/company/traversal-ai/) [<img alt="X" src="assets/icons/x.svg" width="16" />](https://x.com/traversal_ai) |
+| :green_heart:[TRCAA](https://trcaa.tftsr.com/) | Open-core desktop app for incident triage and root cause analysis: guided 5-Whys investigation, PII redaction, and RCA and blameless post-mortem drafting, offline with Ollama or with cloud AI on paid tiers. | On-Prem | [<img alt="Website" src="assets/icons/website.svg" width="16" />](https://trcaa.tftsr.com/) [<img alt="GitHub" src="assets/icons/github.svg" width="16" />](https://github.com/tftsr-llc/tftsr-devops_investigation) |
 | [Vibranium Labs](https://vibraniumlabs.ai) | Vibranium Labs develops Vibe OnCall, an incident-response platform with AI agents for paging, triage, root-cause investigation, remediation, and incident knowledge capture. | SaaS | [<img alt="Website" src="assets/icons/website.svg" width="16" />](https://vibraniumlabs.ai) [<img alt="LinkedIn" src="assets/icons/linkedin.svg" width="16" />](https://www.linkedin.com/company/vibraniumlabs/) |
 | [Vigiles](https://vigileshq.com) | Incident management platform for modern teams with outage detection, on-call alerting, response coordination, status pages, and AI postmortems. | SaaS | [<img alt="Website" src="assets/icons/website.svg" width="16" />](https://vigileshq.com) |
 | [Wild Moose](https://www.wildmoose.ai) | Wild Moose is an always-on AI first responder that gathers context from fragmented observability tools and produces evidence-backed root cause summaries and recommended next actions. | SaaS | [<img alt="Website" src="assets/icons/website.svg" width="16" />](https://www.wildmoose.ai) [<img alt="LinkedIn" src="assets/icons/linkedin.svg" width="16" />](https://www.linkedin.com/company/wild-moose) |
