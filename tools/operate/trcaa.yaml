@@ -1,0 +1,22 @@
+name: TRCAA
+slug: trcaa
+url: https://trcaa.tftsr.com/
+summary: >-
+  Open-core desktop app for incident triage and root cause analysis: guided 5-Whys investigation, PII redaction,
+  and RCA and blameless post-mortem drafting, offline with Ollama or with cloud AI on paid tiers.
+deployment:
+  - on-prem
+opensource: true
+tags:
+  - Incident Response
+  - AIOps
+dateAdded: '2026-12-31'
+claimed: false
+screenshot: /screenshots/trcaa.png
+logo: /logos/trcaa.png
+screenshot_last_fetched: '2026-12-31'
+features:
+  - Walks responders through a 5-Whys investigation and drafts the RCA and blameless post-mortem
+  - Detects and redacts personal data in logs before anything is sent to an AI provider
+  - Runs fully offline with local models through Ollama on the free MIT-licensed core
+github: https://github.com/tftsr-llc/tftsr-devops_investigation
